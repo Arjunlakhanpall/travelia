@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  --color-brand: #00aa6c;
+  --color-brand-dark: #008f5a;
+  --color-surface: #f7f6f3;
+  --color-ink: #1a1a1a;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(ellipse 120% 80% at 100% -10%, rgba(0, 170, 108, 0.06), transparent 50%),
+    radial-gradient(ellipse 90% 60% at -10% 40%, rgba(20, 184, 166, 0.05), transparent 45%),
+    var(--color-surface);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Independent scroll for sticky planner sidebar on large screens */
+@media (min-width: 1024px) {
+  .sidebar-scrollable {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 170, 108, 0.45) transparent;
+  }
+  .sidebar-scrollable::-webkit-scrollbar {
+    width: 8px;
+  }
+  .sidebar-scrollable::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 170, 108, 0.35);
+    border-radius: 999px;
+  }
+}

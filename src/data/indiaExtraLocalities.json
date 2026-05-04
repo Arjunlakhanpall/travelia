@@ -1,0 +1,40 @@
+[
+  {"id":"in-delhi-karol-bagh","name":"Karol Bagh","state":"Delhi","lat":28.6518,"lon":77.1909},
+  {"id":"in-delhi-connaught-place","name":"Connaught Place","state":"Delhi","lat":28.6304,"lon":77.2177},
+  {"id":"in-delhi-chandni-chowk","name":"Chandni Chowk","state":"Delhi","lat":28.656,"lon":77.229},
+  {"id":"in-delhi-hauz-khas","name":"Hauz Khas","state":"Delhi","lat":28.5494,"lon":77.2001},
+  {"id":"in-delhi-saket","name":"Saket","state":"Delhi","lat":28.5245,"lon":77.219},
+  {"id":"in-delhi-lajpat-nagar","name":"Lajpat Nagar","state":"Delhi","lat":28.5677,"lon":77.2433},
+  {"id":"in-delhi-paharganj","name":"Paharganj","state":"Delhi","lat":28.6479,"lon":77.2095},
+  {"id":"in-delhi-rohini","name":"Rohini","state":"Delhi","lat":28.7495,"lon":77.0628},
+  {"id":"in-delhi-dwarka","name":"Dwarka","state":"Delhi","lat":28.5921,"lon":77.046},
+  {"id":"in-delhi-vasant-kunj","name":"Vasant Kunj","state":"Delhi","lat":28.5275,"lon":77.154},
+  {"id":"in-delhi-mayur-vihar","name":"Mayur Vihar","state":"Delhi","lat":28.607,"lon":77.304},
+  {"id":"in-delhi-rajouri-garden","name":"Rajouri Garden","state":"Delhi","lat":28.641,"lon":77.1205},
+  {"id":"in-delhi-pitampura","name":"Pitampura","state":"Delhi","lat":28.695,"lon":77.14},
+
+  {"id":"in-mumbai-bandra","name":"Mumbai — Bandra","state":"Maharashtra","lat":19.0544,"lon":72.8406},
+  {"id":"in-mumbai-colaba","name":"Mumbai — Colaba","state":"Maharashtra","lat":18.9067,"lon":72.8147},
+  {"id":"in-mumbai-andheri","name":"Mumbai — Andheri","state":"Maharashtra","lat":19.1136,"lon":72.8697},
+  {"id":"in-mumbai-powai","name":"Mumbai — Powai","state":"Maharashtra","lat":19.1176,"lon":72.906},
+  {"id":"in-mumbai-goregaon","name":"Mumbai — Goregaon","state":"Maharashtra","lat":19.164,"lon":72.849},
+  {"id":"in-mumbai-thane","name":"Thane (Mumbai region)","state":"Maharashtra","lat":19.2183,"lon":72.9781},
+  {"id":"in-pune-koregaon","name":"Pune — Koregaon Park","state":"Maharashtra","lat":18.5362,"lon":73.8939},
+
+  {"id":"in-blr-indiranagar","name":"Bengaluru — Indiranagar","state":"Karnataka","lat":12.9719,"lon":77.6412},
+  {"id":"in-blr-koramangala","name":"Bengaluru — Koramangala","state":"Karnataka","lat":12.9352,"lon":77.6245},
+  {"id":"in-blr-whitefield","name":"Bengaluru — Whitefield","state":"Karnataka","lat":12.969,"lon":77.75},
+  {"id":"in-blr-jayanagar","name":"Bengaluru — Jayanagar","state":"Karnataka","lat":12.925,"lon":77.5938},
+
+  {"id":"in-hyd-banjarahills","name":"Hyderabad — Banjara Hills","state":"Telangana","lat":17.4065,"lon":78.4772},
+  {"id":"in-hyd-hitech","name":"Hyderabad — HITEC City","state":"Telangana","lat":17.4474,"lon":78.3762},
+
+  {"id":"in-chennai-t-nagar","name":"Chennai — T. Nagar","state":"Tamil Nadu","lat":13.0418,"lon":80.2341},
+  {"id":"in-chennai-besant","name":"Chennai — Besant Nagar","state":"Tamil Nadu","lat":12.999,"lon":80.268},
+
+  {"id":"in-kolkata-parkstreet","name":"Kolkata — Park Street","state":"West Bengal","lat":22.551,"lon":88.352},
+  {"id":"in-kolkata-saltlake","name":"Kolkata — Salt Lake","state":"West Bengal","lat":22.586,"lon":88.41},
+
+  {"id":"in-jaipur-pinkcity","name":"Jaipur — Pink City core","state":"Rajasthan","lat":26.9124,"lon":75.7873},
+  {"id":"in-goa-baga","name":"North Goa — Baga / Calangute","state":"Goa","lat":15.558,"lon":73.753}
+]
